@@ -1,1 +1,1 @@
-This is siderbar
+This is sidebar
